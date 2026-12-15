@@ -7,7 +7,8 @@ slowly add labels I collect.
 Status
 ------
 
-Complete (as of Apr 2025):
+Complete (as of Dec 2026):
   - Radiance UK/US
+  - Criterion US
   - Ignite Films (US)
   - Subkultur USA (US, Vinegar Partner)
