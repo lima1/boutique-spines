@@ -17,6 +17,10 @@ The Vinegar Syndrome partner labels come from Vinegar Syndrome's Collector's
 Checklist. Their spine is the label's catalog number (e.g. AGFA-001), and
 release date and status refer to the US.
 
+The lists are maintained in a private, self-hosted spreadsheet database
+(Grist) and exported to these CSV files, so the CSVs are generated: corrections
+are welcome as issues or pull requests and will be carried over.
+
 
 Status
 ------
