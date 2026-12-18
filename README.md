@@ -1,10 +1,6 @@
-Just a little database of spine numbers of various Boutique blu ray labels.
+Spine numbers of various boutique Blu-ray labels.
 
-Feel free to use pull requests to update or contribute other labels. I plan to
-slowly add labels I collect.
-
-External movie ids were collected using Wikidata. Only ids (and film years for the
-Vinegar Syndrome partner labels) that come from Wikidata are included.
+Corrections and additions are welcome as issues or pull requests.
 
 
 Files
@@ -13,34 +9,38 @@ Files
 One CSV per label. `complete/` has labels whose list starts at the first spine
 number; `incomplete/` has labels of which only part of the catalogue is listed.
 
-The Vinegar Syndrome partner labels come from Vinegar Syndrome's Collector's
-Checklist. Their spine is the label's catalog number (e.g. AGFA-001), and
-release date and status refer to the US.
+Columns (not every label has all of them):
+  - Spine, Title, Alternative (original or English title), Year (of the film)
+  - Release: countries (UK, US, UK/US)
+  - Boxset: the box set(s) the film is in
+  - Format: DVD, Blu ray, Blu ray/4K
+  - UK.Release, US.Release: release date
+  - UK.Status, US.Status: availability, e.g. "LE available", "Standard only",
+    "Pre-order", "OOP"
+  - UK.Barcodes, US.Barcodes: barcodes of all editions, separated by "; "
+  - TMDB.ID, IMDb.ID, Wikidata.ID, Letterboxd.slug
 
-The lists are maintained in a private, self-hosted spreadsheet database
-(Grist) and exported to these CSV files, so the CSVs are generated: corrections
-are welcome as issues or pull requests and will be carried over.
 
-
-Status
+Labels
 ------
 
-Complete (as of Dec 2026):
-  - Radiance UK/US
-  - Criterion US
-  - Ignite Films (US)
+Complete:
+  - Radiance (UK/US)
+  - Criterion, Criterion Eclipse, Criterion Premieres (US)
+  - Ignite Films
   - Vinegar Syndrome partner labels (US):
     1-2 Special, American Genre Film Archive, Art Label, Big World Pictures,
     Bizarro, Bleeding Skull, Brainstorm Media, Canadian International Pictures,
     Cinephobia Releasing, Circle Collective, Dark Sky, Dark Star, Dekanalog,
-    ETR Media, Film Movement, Film Movement Classics, Glass Eye Pix,
-    Gunpowder & Sky, Hope Runs High, Icarus Films, IFC Films, Kani, KimStim,
-    Klubb Super 8, Magnolia Pictures, Memory, Monument Releasing, Muscle,
-    Music Box Selects, NoBudge, Saturn's Core, Seventy-Seven, Several Futures,
-    Shudder, Subkultur USA, The Film Desk, The Horror Section,
+    Delirium Home Video, ETR Media, Film Movement, Film Movement Classics,
+    Glass Eye Pix, Gunpowder & Sky, Hope Runs High, Icarus Films, IFC Films,
+    Kani, KimStim, Klubb Super 8, Magnolia Pictures, Memory, Monument Releasing,
+    Muscle, Music Box Selects, NoBudge, Saturn's Core, Seventy-Seven,
+    Several Futures, Shudder, Subkultur USA, The Film Desk, The Horror Section,
     Umbrella Entertainment, Utopia, VHSHitfest, Watermelon Pictures,
     Wild Eye Releasing, Willa, XYZ Films, Yellow Veil Pictures
 
-Incomplete (as of Dec 2026):
-  - Vinegar Syndrome partner labels (US): Delirium Home Video, Factory 25,
-    Pulse Video
+Incomplete:
+  - Arrow (UK/US)
+  - Severin Films (US)
+  - Vinegar Syndrome partner labels (US): Factory 25, Pulse Video
