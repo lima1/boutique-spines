@@ -1,17 +1,17 @@
 Spine,Title,Alternative,Year,Release.Year,Boxset,Format,US.Release,US.Status,US.Catalog,TMDB.ID,IMDb.ID,Wikidata.ID,Letterboxd.slug
-,Mansion of the Living Dead,,1982,2006,,Blu ray,,Standard only,SEV10666,28806,tt0089547,Q945185,mansion-of-the-living-dead
-,Macumba Sexual,,1981,2006,,Blu ray,,Standard only,SEV10686,81486,tt0085883,Q3842210,macumba-sexual
-,Gwendoline,,1984,2006,,Blu ray/4K,,LE available,SEV21775; SEV93275,19400,tt0087903,Q1425384,gwendoline
-,Felicity,,1979,2006,,Blu ray,,Standard only,SEV91004,45048,tt0079144,Q5441780,felicity
-,Christina,,1984,2006,,Blu ray,,Standard only,SEV91011,106120,tt0087055,Q5110734,christina
+,Mansion of the Living Dead,,1982,2006,,,,OOP,,28806,tt0089547,Q945185,mansion-of-the-living-dead
+,Macumba Sexual,,1981,2006,,,,OOP,,81486,tt0085883,Q3842210,macumba-sexual
+,Gwendoline,,1984,2006,,,,OOP,,19400,tt0087903,Q1425384,gwendoline
+,Felicity,,1979,2006,,,,OOP,,45048,tt0079144,Q5441780,felicity
+,Christina,,1984,2006,,,,OOP,,106120,tt0087055,Q5110734,christina
 ,Black Venus,,1983,2006,,DVD,,Standard only,,46556,tt0085249,Q27917143,black-venus
 ,Gwendoline,,1984,2006,,,,OOP,,19400,tt0087903,Q1425384,gwendoline
 ,Lady Libertine,,1983,2006,,,,OOP,,165612,tt0087287,Q6470327,lady-libertine
 ,Love Circles,,,2006,,,,OOP,,,,,
 ,Once Upon a Girl,,1976,2006,,,,OOP,,42240,tt0279996,Q7091821,once-upon-a-girl
 ,The Inconfessable Orgies of Emmanuelle,,,2007,,DVD,,Standard only,SEV1116,,,,
-,The Sexual Story of O,,,2007,,Blu ray,,LE available,SEV13038,,,,
-,The Psychic,,1977,2007,,Blu ray/4K,,LE available,SEV14501; SEV14505; SEV26755,27703,tt0075614,Q1079719,the-psychic
+,The Sexual Story of O,,,2007,,,,OOP,,,,,
+,The Psychic,,1977,2007,,,,OOP,,27703,tt0075614,Q1079719,the-psychic
 ,Black Emanuelle,,1975,2007,,,,OOP,,40348,tt0072930,Q3740171,black-emanuelle
 ,Black Emanuelle 2,,1976,2007,,,,OOP,,90119,tt0074474,Q3724026,black-emanuelle-2
 ,Black Emmanuelle/White Emmanuelle,,,2007,,,,OOP,,,,,
@@ -30,7 +30,7 @@ Spine,Title,Alternative,Year,Release.Year,Boxset,Format,US.Release,US.Status,US.
 ,Sister Emanuelle,,1977,2007,Black Emanuelle's Box Vol. 1,,,OOP,,59068,tt0078344,Q3977139,sister-emanuelle
 ,Black Emanuelle 2,,1976,2007,Black Emanuelle's Box Vol. 2,,,OOP,,90119,tt0074474,Q3724026,black-emanuelle-2
 ,Emanuelle and the White Slave Trade,,1978,2007,Black Emanuelle's Box Vol. 2,,,OOP,,40132,tt0076878,Q3448093,emanuelle-and-the-white-slave-trade
-,Stone,,1974,2008,,Blu ray,,LE available,SEV8589,14937,tt0072209,Q7618838,stone
+,Stone,,1974,2008,,,,OOP,,14937,tt0072209,Q7618838,stone
 ,Beast in Space,,1980,2008,,,,OOP,,52883,tt0157383,Q17635028,beast-in-space
 ,Bloody Moon,,1981,2008,,Blu ray,,Standard only,,39918,tt0083156,Q3210151,bloody-moon
 ,Cannibal Terror,,1981,2008,,,,OOP,,84372,tt0083185,Q958072,cannibal-terror
@@ -42,8 +42,8 @@ Spine,Title,Alternative,Year,Release.Year,Boxset,Format,US.Release,US.Status,US.
 ,Sister Emanuelle,,1977,2008,,,,OOP,,59068,tt0078344,Q3977139,sister-emanuelle
 ,The Last House on the Beach,,1978,2008,,,,OOP,,91624,tt0078235,Q401916,the-last-house-on-the-beach
 ,The Sister of Ursula,,1978,2008,,,,OOP,,91256,tt0078300,Q3824269,the-sister-of-ursula
-,Nightmare Castle,,1965,2009,,Blu ray,,Standard only,SEV9786,28673,tt0060097,Q3613624,nightmare-castle
-,The Sinful Dwarf,,1973,2009,,Blu ray,,Standard only,SEV9885,39922,tt0070696,Q7764380,the-sinful-dwarf
+,Nightmare Castle,,1965,2009,,,,OOP,,28673,tt0060097,Q3613624,nightmare-castle
+,The Sinful Dwarf,,1973,2009,,,,OOP,,39922,tt0070696,Q7764380,the-sinful-dwarf
 ,Art of Love,,,2009,,,,OOP,,,,,
 ,Door Into Silence,,,2009,,,,OOP,,,,,
 ,Eagles Over London,,1969,2009,,,2009-10-13,OOP,,24971,tt0064571,Q3821397,eagles-over-london
@@ -113,7 +113,7 @@ Spine,Title,Alternative,Year,Release.Year,Boxset,Format,US.Release,US.Status,US.
 ,One on Top of the Other,,1969,2014,The Lucio Fulci Collection,,,OOP,,2993,tt0065148,Q4004435,one-on-top-of-the-other
 ,The Eroticist,,1972,2014,The Lucio Fulci Collection,,,OOP,,30552,tt0068193,Q1125190,the-eroticist
 ,The Psychic,,1977,2014,The Lucio Fulci Collection,,,OOP,,27703,tt0075614,Q1079719,the-psychic
-,Count Dracula,,1970,2015,,Blu ray/4K,2015-12-15,LE available,SEV9847; SEV13932,5620,tt0065569,Q386714,count-dracula
+,Count Dracula,,1970,2015,,Blu ray/4K,2015-12-15,Standard only,SEV9847,5620,tt0065569,Q386714,count-dracula
 ,She Killed in Ecstasy,,1970,2015,,Blu ray/4K,2015-05-12,LE available,SEV9588; SEV20323,28294,tt0066104,Q3960185,she-killed-in-ecstasy
 ,Vampyros Lesbos,,1971,2015,,Blu ray/4K,2015-05-12,LE available,SEV9571; SEV20326,17343,tt0066380,Q575980,vampyros-lesbos
 ,Video Nasties: Draconian Days,,,2015,,DVD,,Standard only,SEV9496,,,,
@@ -125,7 +125,7 @@ Spine,Title,Alternative,Year,Release.Year,Boxset,Format,US.Release,US.Status,US.
 ,Zombies: The Beginning,,2007,2015,,,,OOP,,105989,tt1043585,Q219807,zombies-the-beginning
 ,Cannibal Terror,,1981,2015,Devil Hunter/Cannibal Terror,,2015-08-18,OOP,,84372,tt0083185,Q958072,cannibal-terror
 ,Devil Hunter,,1980,2015,Devil Hunter/Cannibal Terror,,2015-08-18,OOP,,84362,tt0080486,Q1713438,devil-hunter
-,Burial Ground,,1981,2016,,Blu ray/4K,,LE available,SEV14816; SEV91172,24919,tt0081248,Q1215875,burial-ground
+,Burial Ground,,1981,2016,,Blu ray,,LE available,SEV91172,24919,tt0081248,Q1215875,burial-ground
 ,Felicity,,1979,2016,,Blu ray,2016-03-29,Standard only,SEV91004,45048,tt0079144,Q5441780,felicity
 ,Christina,,1984,2016,,Blu ray,,Standard only,SEV91011,106120,tt0087055,Q5110734,christina
 ,What?,,1972,2016,,Blu ray,2016-04-26,Standard only,SEV91028,81522,tt0070913,Q644316,what
@@ -162,7 +162,6 @@ Spine,Title,Alternative,Year,Release.Year,Boxset,Format,US.Release,US.Status,US.
 ,The Changeling,,1980,2018,,Blu ray/4K,2018-08-07,LE available,SEV11136; SEV92292; SEV92308,13550,tt0080516,Q1168623,the-changeling
 ,Eaten Alive!,,1980,2018,,Blu ray/4K,2018-02-13,LE available,SEV17041; SEV92162; SEV92223,8690,tt0081112,Q1754886,eaten-alive-1980
 ,Baskin,,2015,2018,,Blu ray,,Standard only,SEV19447,334394,tt4935418,Q23978441,baskin-2015
-,Baskın,,,2018,,Blu ray,,Standard only,SEV19447,,,,
 ,Threads,,1984,2018,,Blu ray/4K,2018-01-30,LE available,SEV21191; SEV92100,17835,tt0090163,Q1412119,threads
 ,Absurd,,1981,2018,,Blu ray/4K,2018-09-25,LE available,SEV21787; SEV92476,5421,tt0084028,Q333558,absurd-1981
 ,The Sadist of Notre Dame,,,2018,,Blu ray,2018-04-03,Standard only,SEV92193,,,,
@@ -204,7 +203,7 @@ Spine,Title,Alternative,Year,Release.Year,Boxset,Format,US.Release,US.Status,US.
 ,The Uncanny,,1977,2019,,Blu ray,2019-05-28,Standard only,SEV93015,75903,tt0076853,Q7771303,the-uncanny
 ,Viy,,1967,2019,,Blu ray,2019-06-01,Standard only,SEV93077,57230,tt0062453,Q331405,viy
 ,Killer Crocodile,,1989,2019,,Blu ray,2019-09-24,LE available,SEV93091; SEV93305,78402,tt0143338,Q2266898,killer-crocodile
-,Killer Crocodile 2,,1990,2019,,Blu ray,2019-09-24,LE available,SEV93091; SEV93305,161368,tt0099934,Q3815220,killer-crocodile-2
+,Killer Crocodile 2,,1990,2019,,Blu ray,,LE available,SEV93305,161368,tt0099934,Q3815220,killer-crocodile-2
 ,The Beast in Heat,,1977,2019,,Blu ray,2019-06-25,Standard only,SEV93114,36879,tt0076649,Q1113812,the-beast-in-heat
 ,The Wax Mask,,1997,2019,,Blu ray,2019-09-24,LE available,SEV93138; SEV93312,28494,tt0119588,Q1159385,the-wax-mask
 ,Paganini Horror,,1989,2019,,Blu ray,2019-10-29,Standard only,SEV93237,67183,tt0095812,Q1604997,paganini-horror
@@ -223,8 +222,7 @@ Spine,Title,Alternative,Year,Release.Year,Boxset,Format,US.Release,US.Status,US.
 ,The Blood Drinkers,,1964,2019,Hemisphere Box of Horrors,,2019-04-09,OOP,,126693,tt0060175,Q20583442,the-blood-drinkers
 ,The Torture Chamber of Dr. Sadism,,1967,2019,Hemisphere Box of Horrors,,2019-04-09,OOP,,12602,tt0062235,Q318864,the-torture-chamber-of-dr-sadism
 ,Tales of the Uncanny,,,2020,,Blu ray,2020-11-27,Standard only,SEV10290,,,,
-,The Black Cat,,1966,2020,,4K,,LE available,SEV21629,93888,tt0060171,Q116025475,the-black-cat-1966
-,The Black Cat,,1989,2020,,4K,2020-10-27,LE available,SEV21629,37977,tt0096932,Q3794091,the-black-cat-1989
+,The Black Cat,Demons 6,1989,2020,,Blu ray,,OOP,,37977,tt0096932,Q3794091,the-black-cat-1989
 ,The Black Cat,,1981,2020,,4K,,LE available,SEV21629,26503,tt0080440,Q572215,the-black-cat-1981
 ,Angel's Wild Women,,1972,2020,Al Adamson: The Masterpiece Collection,Blu ray,2020-06-02,Standard only,SEV21901,89146,tt0068211,Q4763016,angels-wild-women
 ,Black Heat,,1976,2020,Al Adamson: The Masterpiece Collection,Blu ray,2020-06-02,Standard only,SEV21901,60087,tt0125015,Q4920914,black-heat
@@ -263,7 +261,6 @@ Spine,Title,Alternative,Year,Release.Year,Boxset,Format,US.Release,US.Status,US.
 ,Blood & Flesh: The Reel Life & Ghastly Death of Al Adamson,,,2020,,Blu ray,2020-04-21,Standard only,SEV93602,,,,
 ,Carnival Magic,,1981,2020,,Blu ray,2020-04-21,Standard only,SEV93626,29419,tt0207374,Q5044097,carnival-magic
 ,Satan's Slave,,1982,2020,,Blu ray,2020-05-26,Standard only,SEV93657,98154,tt0281048,Q7162696,satans-slave-1980
-,Satan's Slaves,,2017,2020,,Blu ray,,Standard only,SEV93657,467012,tt7076834,Q41850450,satans-slaves
 ,A Quiet Place to Kill,,1970,2020,The Complete Lenzi/Baker Giallo Collection,Blu ray,2020-07-07,Standard only,SEV93695,105079,tt0064787,Q3895248,a-quiet-place-to-kill
 ,Knife of Ice,,1972,2020,The Complete Lenzi/Baker Giallo Collection,Blu ray,2020-07-07,Standard only,SEV93695,28488,tt0068394,Q2424089,knife-of-ice
 ,Paranoia,,1969,2020,The Complete Lenzi/Baker Giallo Collection,Blu ray,2020-07-07,Standard only,SEV93695,64525,tt0063413,Q3885751,paranoia-1969
@@ -315,7 +312,6 @@ Spine,Title,Alternative,Year,Release.Year,Boxset,Format,US.Release,US.Status,US.
 ,Grizzly,,1976,2021,,Blu ray,2021-04-27,LE available,SEV4896; SEV8831,55784,tt0074593,Q2019449,grizzly
 ,Deep Blood,,1989,2021,,Blu ray,2021-04-27,Standard only,SEV4922,171993,tt0097178,Q5250084,deep-blood
 ,Strike Commando,,1987,2021,,Blu ray,2021-06-22,Standard only,SEV5380,86251,tt0094059,Q1104775,strike-commando
-,Strike Commando,,1987,2021,,Blu ray,2021-06-22,Standard only,SEV5381,86251,tt0094059,Q1104775,strike-commando
 ,Strike Commando 2,,1988,2021,,Blu ray,2021-06-22,Standard only,SEV5381,122473,tt0098398,Q25947,strike-commando-2
 ,Challenge the Devil,,1963,2021,The Eurocrypt of Christopher Lee Collection,Blu ray,2021-06-22,Standard only,SEV5387,225029,tt0276499,Q2024991,challenge-the-devil
 ,Crypt of the Vampire,,1964,2021,The Eurocrypt of Christopher Lee Collection,Blu ray,2021-06-22,Standard only,SEV5387,221767,tt0057280,Q601365,crypt-of-the-vampire
@@ -436,7 +432,7 @@ Spine,Title,Alternative,Year,Release.Year,Boxset,Format,US.Release,US.Status,US.
 ,The Thrill Killers,,1964,2022,The Incredibly Strange Films of Ray Dennis Steckler,Blu ray,2022-10-25,Standard only,,63022,tt0058653,Q7769135,the-thrill-killers
 ,Wild Guitar,,1962,2022,The Incredibly Strange Films of Ray Dennis Steckler,Blu ray,2022-10-25,Standard only,,89924,tt0056693,Q12133405,wild-guitar
 ,Dracula and Son,,1976,2023,,Blu ray,2023-09-26,Standard only,SEV10468,11786,tt0079075,Q378736,dracula-and-son
-,The Inconfessable Orgies of Emmanuelle,,,2023,,DVD/Blu ray,2023-08-29,LE available,SEV1116; SEV13131,,,,
+,The Inconfessable Orgies of Emmanuelle,,,2023,,DVD/Blu ray,2023-08-29,LE available,SEV13131,,,,
 ,Attack Force Z,,1982,2023,,Blu ray,2023-03-28,Standard only,SEV11850,43279,tt0083591,Q463579,attack-force-z
 ,Drowning by Numbers,,1988,2023,,Blu ray/4K,2023-05-30,LE available,SEV12146; SEV12572,27362,tt0092929,Q2297293,drowning-by-numbers
 ,Almost Human,,1974,2023,Violent Streets: The Umberto Lenzi/Tomas Milian Collection,Blu ray,2023-03-28,Standard only,SEV12187,50236,tt0071840,Q1093659,almost-human
@@ -481,13 +477,13 @@ Spine,Title,Alternative,Year,Release.Year,Boxset,Format,US.Release,US.Status,US.
 ,Footprints on the Moon,,1975,2023,,Blu ray,2023-09-26,Standard only,SEV13566,82362,tt0071950,Q3828934,footprints-on-the-moon-1975
 ,Bad Biology,,2008,2023,,Blu ray/4K,2024-01-30,Standard only,SEV13567; SEV14491; SEV79704,15991,tt0974977,Q2617611,bad-biology
 ,Clearcut,,1991,2023,,Blu ray,2023-10-24,Standard only,SEV13930,116494,tt0101592,Q985020,clearcut
-,Count Dracula,,1970,2023,,Blu ray/4K,2023-11-28,LE available,SEV9847; SEV13932,5620,tt0065569,Q386714,count-dracula
+,Count Dracula,,1970,2023,,Blu ray/4K,2023-11-28,LE available,SEV13932,5620,tt0065569,Q386714,count-dracula
 ,Blood Suckers,,1970,2023,Cushing Curiosities,Blu ray,2023-12-12,Standard only,SEV13939,77399,tt0065887,Q6014242,blood-suckers-1971
 ,Cone of Silence,,,2023,Cushing Curiosities,Blu ray,2023-12-12,Standard only,SEV13939,,,,
 ,Suspect,,1960,2023,Cushing Curiosities,Blu ray,2023-12-12,Standard only,SEV13939,114251,tt0054244,Q7649155,suspect-1960
 ,Tender Dracula,,1974,2023,Cushing Curiosities,Blu ray,2023-12-12,Standard only,SEV13939,153281,tt0073794,Q1767565,tender-dracula
 ,The Man Who Finally Died,,1963,2023,Cushing Curiosities,Blu ray,2023-12-12,Standard only,SEV13939,126755,tt0056216,Q7749933,the-man-who-finally-died
-,Doctor Butcher M.D.,,,2023,Doctor Butcher M.D./Zombie Holocaust,Blu ray/4K,,LE available,SEV14096; SEV91035,,,,
+,Doctor Butcher M.D.,,,2023,Doctor Butcher M.D./Zombie Holocaust,4K,,LE available,SEV14096,,,,
 ,Umbracle,,1972,2023,Vampir-Cuadecuc/Umbracle,Blu ray,,Standard only,SEV14100,137619,tt0066499,Q7881378,umbracle
 ,Vampir Cuadecuc,,1970,2023,Vampir-Cuadecuc/Umbracle,Blu ray,,Standard only,SEV14100,126278,tt0066517,Q3006638,vampir-cuadecuc
 ,Castle of Blood,,1964,2023,Danza Macabra Vol. Two: The Italian Gothic Collection,Blu ray/4K,2024-01-30,Standard only,SEV14277,28532,tt0057993,Q2253504,castle-of-blood
@@ -514,7 +510,7 @@ Spine,Title,Alternative,Year,Release.Year,Boxset,Format,US.Release,US.Status,US.
 ,Castle of Blood,,1964,2024,,Blu ray/4K,2024-08-27,Standard only,SEV14282; SEV16193,28532,tt0057993,Q2253504,castle-of-blood
 ,Bloodmoon,,1990,2024,,Blu ray,2024-02-01,Standard only,SEV14612,83717,tt0096954,Q4241471,bloodmoon-1990
 ,"Dracula, Prisoner of Frankenstein",,1972,2024,,Blu ray,2024-03-26,LE available,SEV14815,3199,tt0065660,Q466731,dracula-prisoner-of-frankenstein
-,Burial Ground,,1981,2024,,Blu ray/4K,2024-03-26,LE available,SEV14816; SEV91172,24919,tt0081248,Q1215875,burial-ground
+,Burial Ground,,1981,2024,,Blu ray/4K,2024-03-26,LE available,SEV14816,24919,tt0081248,Q1215875,burial-ground
 ,LOLA,,2022,2024,,Blu ray,2024-04-30,Standard only,SEV15000,941019,tt11366674,Q113557794,lola-2022
 ,Hot Spur,,,2024,,Blu ray,2024-04-30,Standard only,SEV15047,,,,
 ,The Scavengers,,1969,2024,,Blu ray,2024-04-30,Standard only,SEV15048,105063,tt0067714,Q28442829,the-scavengers-1969
@@ -541,7 +537,7 @@ Spine,Title,Alternative,Year,Release.Year,Boxset,Format,US.Release,US.Status,US.
 ,The Five Days,,1973,2024,Dario Argento's Deep Cuts,Blu ray,2024-11-26,Standard only,SEV15996,48853,tt0069884,Q1092349,the-five-days
 ,A Dog Called... Vengeance,,1977,2024,,Blu ray,2024-09-24,Standard only,SEV16097,89958,tt0075059,Q85982212,a-dog-called-vengeance
 ,Alison's Birthday,,1981,2024,,Blu ray,2024-10-15,Standard only,SEV7672; SEV16292,147641,tt0078751,Q4727001,alisons-birthday
-,The Demon,,1963,2024,,Blu ray,2024-10-15,Standard only,SEV7672; SEV16293,138765,tt0167886,Q3793737,the-demon-1963
+,The Demon,,1963,2024,,Blu ray,2024-10-15,Standard only,SEV16293,138765,tt0167886,Q3793737,the-demon-1963
 ,Akelarre,,1984,2024,All The Haunts Be Ours: A Compendium Of Folk Horror Vol. 2,Blu ray,2024-11-19,Standard only,SEV16428,263412,tt0086864,Q4700589,akelarre
 ,Bakeneko: A Vengeful Spirit,,,2024,All The Haunts Be Ours: A Compendium Of Folk Horror Vol. 2,Blu ray,2024-11-19,Standard only,SEV16428,,,,
 ,Beauty and the Beast,,1978,2024,All The Haunts Be Ours: A Compendium Of Folk Horror Vol. 2,Blu ray,2024-11-19,Standard only,SEV16428,70349,tt0078054,Q3206614,beauty-and-the-beast-1978
@@ -630,7 +626,6 @@ Spine,Title,Alternative,Year,Release.Year,Boxset,Format,US.Release,US.Status,US.
 ,The Ghost of Peter Sellers,,2018,2025,,Blu ray,2025-08-26,Standard only,SEV18525,540000,tt4857058,Q96408780,the-ghost-of-peter-sellers
 ,Skinheads,,1993,2025,,Blu ray,2025-11-25,Standard only,SEV18622,139290,tt0211032,Q3985217,skinheads-1993
 ,Baskin,,2015,2025,,4K,2025-10-14,LE available,SEV18627,334394,tt4935418,Q23978441,baskin-2015
-,Baskın,,,2025,,4K,2025-10-14,LE available,SEV18627,,,,
 ,Dead Sleep,,1991,2025,,Blu ray,2025-11-25,Standard only,SEV18641,128787,tt0099376,Q5245405,dead-sleep
 ,Negatives,,1968,2025,,Blu ray,2025-08-26,LE available,SEV18644,155455,tt0063338,Q6987280,negatives
 ,Ferat Vampire,,1981,2025,,Blu ray,2025-10-14,LE available,SEV18725,66127,tt0083264,Q908750,ferat-vampire
@@ -648,8 +643,6 @@ Spine,Title,Alternative,Year,Release.Year,Boxset,Format,US.Release,US.Status,US.
 ,Emmanuelle 3,,1977,2025,Saga Erotica: The Emmanuelle Collection,Blu ray/4K,2025-12-09,Standard only,SEV19507,39412,tt0077497,Q2364074,emmanuelle-3
 ,Emmanuelle: The Joys of a Woman,,1975,2025,Saga Erotica: The Emmanuelle Collection,Blu ray/4K,2025-12-09,Standard only,SEV19507,28209,tt0072933,Q2251841,emmanuelle-the-joys-of-a-woman
 ,Emmanuelle,,1974,2025,,Blu ray/4K,2025-12-09,Standard only,SEV19853; SEV19859,24402,tt0071464,Q1313289,emmanuelle
-,Emmanuelle 3,,1977,2025,,Blu ray/4K,,Standard only,SEV19853; SEV19859,39412,tt0077497,Q2364074,emmanuelle-3
-,Emmanuelle: The Joys of a Woman,,1975,2025,,Blu ray/4K,,Standard only,SEV19853; SEV19859,28209,tt0072933,Q2251841,emmanuelle-the-joys-of-a-woman
 ,North Sea Is Death Sea,,,2025,,Blu ray,2026-04-28,LE available,SEV19901,,,,
 ,The Final Programme,,1973,2025,,Blu ray/4K,2025-11-28,LE available,SEV19986; SEV20570,42471,tt0070289,Q9377397,the-final-programme
 ,Battered Flesh,,1978,2025,Exorcismo: Defying a Dictator & Raising Hell in Post-Franco Spain,Blu ray,2026-02-03,Standard only,SEV20023,420127,tt0075810,Q63767282,battered-flesh
@@ -795,3 +788,4 @@ Spine,Title,Alternative,Year,Release.Year,Boxset,Format,US.Release,US.Status,US.
 ,Jungle Raiders,,1985,2026,ANTONIO MARGHERITI & THE JUNGLES OF DOOM:  HIS ‘80s ADVENTURE FILMS,Blu ray/4K,2026-03-24,LE available,,87119,tt0087607,Q1213706,jungle-raiders
 ,The Ark of the Sun God,,1984,2026,ANTONIO MARGHERITI & THE JUNGLES OF DOOM:  HIS ‘80s ADVENTURE FILMS,Blu ray/4K,2026-03-24,LE available,,105236,tt0086339,Q1220014,the-ark-of-the-sun-god
 ,The Hunters of the Golden Cobra,,1982,2026,ANTONIO MARGHERITI & THE JUNGLES OF DOOM:  HIS ‘80s ADVENTURE FILMS,Blu ray/4K,2026-03-24,LE available,,101444,tt0084104,Q1430461,the-hunters-of-the-golden-cobra
+,"I, Emmanuelle",A Man for Emmanuelle,1969,2025,Saga Erotica: The Emmanuelle Collection,Blu ray/4K,2025-12-09,Standard only,SEV19507,28573,tt0123916,Q1994947,a-man-for-emmanuelle
