@@ -1,17 +1,21 @@
-Spine,Title,Alternative,Year,Format,Limited,US.Release,US.Status,TMDB.ID,IMDb.ID,Wikidata.ID,Letterboxd.slug
-BS-001,Blonde Death,,,Blu ray,"1,000 UNITS - SLIPCOVER",2024-01-01,Standard only,,,,
-BS-002,"Other Dimension and the Films of Fabio Salerno, The",,,Blu ray,"1,000 UNITS - SLIPCOVER",2024-04-01,Standard only,,,,
-BS-003,Way Bad Stone,,,Blu ray,"1,000 UNITS - SLIPCOVER",2024-07-01,Standard only,,,,
-BS-004,In Memorium,,,Blu ray,"1,000 UNITS - SLIPCOVER",2024-10-01,Standard only,,,,
-BS-005,Disembodied,,1998,Blu ray/4K,"2,000 UNITS - SLIPCOVER",2025-01-01,Standard only,376415,tt0225528,Q59784144,disembodied
-BS-006,Cannibal Orgy and the Films of J.T. IV,,,Blu ray,"2,000 UNITS - SLIPCOVER",2025-03-01,LE available,,,,
-BS-007,"Soultangler, The",,,Blu ray,"2,000 UNITS - SLIPCOVER",2025-05-01,Standard only,,,,
-BS-008,Suroh: Alien Hitchhiker,,,Blu ray,"1,000 UNITS - SLIPCOVER",2025-06-01,Standard only,,,,
-BS-009,Phantasmatapes,,,Blu ray,"1,000 UNITS - SLIPCOVER",2025-09-01,Standard only,,,,
-BS-010,Backyard Bloodbaths,,,Blu ray,"2,000 UNITS - SLIPCOVER",2025-10-01,Standard only,,,,
-BS-011,Fuji_Jukai.mov,,,Blu ray,"1,000 UNITS - SLIPCOVER",2025-12-01,Standard only,,,,
-BS-012,Folies Meurtrières and the Films of Antoine Pellissier,,,Blu ray,"1,000 UNITS - SLIPCOVER",2026-02-01,Standard only,,,,
-BS-013,House of Dreams,,,Blu ray,"1,000 UNITS - SLIPCOVER",2026-04-01,Standard only,260776,tt0057159,Q139042781,
-BS-014,Ninja Zombie,,,Blu ray,"1,000 UNITS - SLIPCOVER",2026-06-01,Standard only,,,,
-BS-015,Phantasmatapes II,,,Blu ray,"1,000 UNITS - SLIPCOVER",2026-09-01,Standard only,,,,
-BS-016,Ogroff,,1983,Blu ray,"2,000 UNITS - SLIPCOVER",2026-10-01,LE available,105907,tt0844321,Q3275159,ogroff
+Spine,Title,Alternative,Year,Boxset,Format,Limited,US.Release,US.Status,TMDB.ID,IMDb.ID,Wikidata.ID,Letterboxd.slug
+BS-001,Blonde Death,,1984,,Blu ray,"1,000 UNITS - SLIPCOVER",2024-01-01,Standard only,,,,
+BS-002,"Other Dimension and the Films of Fabio Salerno, The",,,,Blu ray,"1,000 UNITS - SLIPCOVER",2024-04-01,Standard only,,,,
+BS-003,Way Bad Stone,,,,Blu ray,"1,000 UNITS - SLIPCOVER",2024-07-01,Standard only,,,,
+BS-004,In Memorium,,,,Blu ray,"1,000 UNITS - SLIPCOVER",2024-10-01,Standard only,,,,
+BS-005,Disembodied,,1998,,Blu ray/4K,"2,000 UNITS - SLIPCOVER",2025-01-01,Standard only,376415,tt0225528,Q59784144,disembodied
+BS-006,Cannibal Orgy,,1985,Cannibal Orgy and the Films of J.T. IV,Blu ray,"2,000 UNITS - SLIPCOVER",2025-03-01,LE available,,,,
+BS-006,Nightmare City,,1984,Cannibal Orgy and the Films of J.T. IV,Blu ray,"2,000 UNITS - SLIPCOVER",2025-03-01,LE available,,,,
+BS-007,"Soultangler, The",,,,Blu ray,"2,000 UNITS - SLIPCOVER",2025-05-01,Standard only,,,,
+BS-008,Suroh: Alien Hitchhiker,,,,Blu ray,"1,000 UNITS - SLIPCOVER",2025-06-01,Standard only,,,,
+BS-009,Phantasmatapes,,,,Blu ray,"1,000 UNITS - SLIPCOVER",2025-09-01,Standard only,,,,
+BS-010,Backyard Bloodbaths,,,,Blu ray,"2,000 UNITS - SLIPCOVER",2025-10-01,Standard only,,,,
+BS-011,Fuji_Jukai.mov,,,,Blu ray,"1,000 UNITS - SLIPCOVER",2025-12-01,Standard only,,,,
+BS-012,Folies Meurtrières,,1984,Folies Meurtrières and the Films of Antoine Pellissier,Blu ray,"1,000 UNITS - SLIPCOVER",2026-02-01,Standard only,338224,tt5668262,Q123567504,killing-spree-1984
+BS-012,Les proies du mal,,1982,Folies Meurtrières and the Films of Antoine Pellissier,Blu ray,"1,000 UNITS - SLIPCOVER",2026-02-01,Standard only,,,,
+BS-012,Maleficia,,1998,Folies Meurtrières and the Films of Antoine Pellissier,Blu ray,"1,000 UNITS - SLIPCOVER",2026-02-01,Standard only,130935,tt2733060,Q123567513,maleficia
+BS-012,Horrificia,,2021,Folies Meurtrières and the Films of Antoine Pellissier,Blu ray,"1,000 UNITS - SLIPCOVER",2026-02-01,Standard only,,,,
+BS-013,House of Dreams,,,,Blu ray,"1,000 UNITS - SLIPCOVER",2026-04-01,Standard only,260776,tt0057159,Q139042781,
+BS-014,Ninja Zombie,,,,Blu ray,"1,000 UNITS - SLIPCOVER",2026-06-01,Standard only,,,,
+BS-015,Phantasmatapes II,,,,Blu ray,"1,000 UNITS - SLIPCOVER",2026-09-01,Standard only,,,,
+BS-016,Ogroff,,1983,,Blu ray,"2,000 UNITS - SLIPCOVER",2026-10-01,LE available,105907,tt0844321,Q3275159,ogroff

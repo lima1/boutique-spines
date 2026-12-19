@@ -1,16 +1,17 @@
-Spine,Title,Alternative,Year,Format,Limited,US.Release,US.Status,TMDB.ID,IMDb.ID,Wikidata.ID,Letterboxd.slug
-CC-001,Donny's Bar Mitzvah,,,Blu ray,"1,400 UNITS - SLIPCOVER",2021-05-01,Standard only,797884,tt9217296,Q132732803,
-CC-002,Assholes,,,Blu ray,"2,000 UNITS - SLIPCOVER",2021-12-01,LE available,,,,
-CC-003,Quiet City / Dance Party USA,,,Blu ray,"1,000 UNITS - SLIPCOVER",2022-02-01,Standard only,,,,
-CC-004,Project Space 13,,,Blu ray,"1,000 UNITS - SLIPCOVER",2022-03-01,LE available,,,,
-CC-005,Beauty Day,,2011,Blu ray,"1,000 UNITS - SLIPCOVER",2022-04-01,Standard only,82967,tt1922555,Q4877875,beauty-day
-CC-006,Heavy Metal Parking Lot,,1986,Blu ray,"2,500 UNITS - SLIPCOVER",2022-07-01,OOP,54642,tt0322526,Q1592636,heavy-metal-parking-lot
-CC-007,How to Build a Time Machine,,2016,Blu ray,"1,000 UNITS - SLIPCOVER",2023-03-01,LE available,272787,tt5696188,Q24686434,how-to-build-a-time-machine
-CC-008,"Great Basin, The",,,Blu ray,"1,000 UNITS - SLIPCOVER",2023-04-01,LE available,,,,
-CC-009,What Doesn't Float,,,Blu ray,"1,000 UNITS - SLIPCOVER",2023-09-01,LE available,1097990,tt11438854,Q122038716,what-doesnt-float
-CC-010,With Love and a Major Organ,,2023,Blu ray,"1,000 UNITS - SLIPCOVER",2024-06-01,LE available,1083859,tt23464394,Q116951834,with-love-and-a-major-organ
-CC-011,"Visitor, The",,2023,Blu ray,"2,000 UNITS - SLIPCOVER",2025-03-01,LE available,1170283,tt30414712,Q124306287,the-visitor-2024
-CC-012,King Baby,,2024,Blu ray,500 UNITS - SLIPCOVER,2026-03-01,LE available,1207602,tt19823156,Q124305290,king-baby-2024
-CC-013,Pools,,,Blu ray,500 UNITS - SLIPCOVER,2026-05-01,LE available,849192,tt10343438,Q135967777,pools-2025
-CC-014,"American Affair, An",,2008,Blu ray,500 UNITS - SLIPCOVER,2026-07-01,LE available,20263,tt0899138,Q3476303,an-american-affair
-CC-015,Honeyjoon,,2025,Blu ray,500 UNITS - SLIPCOVER,2026-08-01,LE available,1397909,tt32648803,Q134592330,honeyjoon
+Spine,Title,Alternative,Year,Boxset,Format,Limited,US.Release,US.Status,TMDB.ID,IMDb.ID,Wikidata.ID,Letterboxd.slug
+CC-001,Donny's Bar Mitzvah,,,,Blu ray,"1,400 UNITS - SLIPCOVER",2021-05-01,Standard only,797884,tt9217296,Q132732803,
+CC-002,Assholes,,,,Blu ray,"2,000 UNITS - SLIPCOVER",2021-12-01,LE available,,,,
+CC-003,Quiet City,,2007,Quiet City / Dance Party USA,Blu ray,"1,000 UNITS - SLIPCOVER",2022-02-01,Standard only,46883,tt0914382,Q7271855,quiet-city
+CC-003,"Dance Party, USA",,2006,Quiet City / Dance Party USA,Blu ray,"1,000 UNITS - SLIPCOVER",2022-02-01,Standard only,74790,tt0497351,Q5215182,dance-party-usa
+CC-004,Project Space 13,,,,Blu ray,"1,000 UNITS - SLIPCOVER",2022-03-01,LE available,,,,
+CC-005,Beauty Day,,2011,,Blu ray,"1,000 UNITS - SLIPCOVER",2022-04-01,Standard only,82967,tt1922555,Q4877875,beauty-day
+CC-006,Heavy Metal Parking Lot,,1986,,Blu ray,"2,500 UNITS - SLIPCOVER",2022-07-01,OOP,54642,tt0322526,Q1592636,heavy-metal-parking-lot
+CC-007,How to Build a Time Machine,,2016,,Blu ray,"1,000 UNITS - SLIPCOVER",2023-03-01,LE available,272787,tt5696188,Q24686434,how-to-build-a-time-machine
+CC-008,"Great Basin, The",,,,Blu ray,"1,000 UNITS - SLIPCOVER",2023-04-01,LE available,,,,
+CC-009,What Doesn't Float,,,,Blu ray,"1,000 UNITS - SLIPCOVER",2023-09-01,LE available,1097990,tt11438854,Q122038716,what-doesnt-float
+CC-010,With Love and a Major Organ,,2023,,Blu ray,"1,000 UNITS - SLIPCOVER",2024-06-01,LE available,1083859,tt23464394,Q116951834,with-love-and-a-major-organ
+CC-011,"Visitor, The",,2023,,Blu ray,"2,000 UNITS - SLIPCOVER",2025-03-01,LE available,1170283,tt30414712,Q124306287,the-visitor-2024
+CC-012,King Baby,,2024,,Blu ray,500 UNITS - SLIPCOVER,2026-03-01,LE available,1207602,tt19823156,Q124305290,king-baby-2024
+CC-013,Pools,,,,Blu ray,500 UNITS - SLIPCOVER,2026-05-01,LE available,849192,tt10343438,Q135967777,pools-2025
+CC-014,"American Affair, An",,2008,,Blu ray,500 UNITS - SLIPCOVER,2026-07-01,LE available,20263,tt0899138,Q3476303,an-american-affair
+CC-015,Honeyjoon,,2025,,Blu ray,500 UNITS - SLIPCOVER,2026-08-01,LE available,1397909,tt32648803,Q134592330,honeyjoon

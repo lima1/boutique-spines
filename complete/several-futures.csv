@@ -1,13 +1,15 @@
-Spine,Title,Alternative,Year,Format,Limited,US.Release,US.Status,TMDB.ID,IMDb.ID,Wikidata.ID,Letterboxd.slug
-SF-001,Leila and the Wolves,,,Blu ray,"1,000 UNITS - SLIPCOVER",2025-09-01,LE available,273854,tt0087608,Q30689109,leila-and-the-wolves
-SF-002,7 Walks with Mark Brown,,,Blu ray,500 UNITS - SLIPCOVER,2026-01-01,LE available,1301218,tt32874925,Q134972717,
-SF-003,Petite Solange,,2021,Blu ray,500 UNITS - SLIPCOVER,2026-02-01,LE available,749107,tt10376800,Q108003834,little-solange
-SF-004,"Temple Woods Gang, The",,,Blu ray,500 UNITS - SLIPCOVER,2026-03-01,LE available,1000517,tt21163478,Q122051533,the-temple-woods-gang
-SF-005,"Small, Slow But Steady",,2022,Blu ray,500 UNITS - SLIPCOVER,2026-04-01,LE available,928730,tt17309864,Q116691827,small-slow-but-steady
-SF-006,Phantom Beirut,,1998,Blu ray,500 UNITS - SLIPCOVER,2026-05-01,LE available,327874,tt0185605,Q7180544,beirut-phantom
-SF-007,Erotic Nature: The Films of Pierre Creton,,,Blu ray,500 UNITS - SLIPCOVER,2026-06-01,LE available,,,,
-SF-008,"Razor's Edge, The",,1985,Blu ray,500 UNITS - SLIPCOVER,2026-07-01,LE available,330377,tt0088673,Q3549854,a-suspended-life
-SF-009,Aloïse,,1975,Blu ray,500 UNITS - SLIPCOVER,2026-08-01,LE available,64096,tt0071125,Q659442,aloise
-SF-010,Ombres de soie,,,Blu ray,500 UNITS - SLIPCOVER,2026-09-01,Standard only,,,,
-SF-011,All the Long Nights,,2024,Blu ray,500 UNITS - SLIPCOVER,2026-10-01,Standard only,1086011,tt26731970,Q124577250,all-the-long-nights
-SF-012,"Two Seasons, Two Strangers",,2025,Blu ray,500 UNITS - SLIPCOVER,2026-11-01,Standard only,1462735,tt37538491,Q135266274,two-seasons-two-strangers
+Spine,Title,Alternative,Year,Boxset,Format,Limited,US.Release,US.Status,TMDB.ID,IMDb.ID,Wikidata.ID,Letterboxd.slug
+SF-001,Leila and the Wolves,,,,Blu ray,"1,000 UNITS - SLIPCOVER",2025-09-01,LE available,273854,tt0087608,Q30689109,leila-and-the-wolves
+SF-002,7 Walks with Mark Brown,,,,Blu ray,500 UNITS - SLIPCOVER,2026-01-01,LE available,1301218,tt32874925,Q134972717,
+SF-003,Petite Solange,,2021,,Blu ray,500 UNITS - SLIPCOVER,2026-02-01,LE available,749107,tt10376800,Q108003834,little-solange
+SF-004,"Temple Woods Gang, The",,,,Blu ray,500 UNITS - SLIPCOVER,2026-03-01,LE available,1000517,tt21163478,Q122051533,the-temple-woods-gang
+SF-005,"Small, Slow But Steady",,2022,,Blu ray,500 UNITS - SLIPCOVER,2026-04-01,LE available,928730,tt17309864,Q116691827,small-slow-but-steady
+SF-006,Phantom Beirut,,1998,,Blu ray,500 UNITS - SLIPCOVER,2026-05-01,LE available,327874,tt0185605,Q7180544,beirut-phantom
+SF-007,Secteur 545,,2004,Erotic Nature: The Films of Pierre Creton,Blu ray,500 UNITS - SLIPCOVER,2026-06-01,LE available,513849,tt0425437,Q48751501,secteur-545
+SF-007,Maniquerville,,2010,Erotic Nature: The Films of Pierre Creton,Blu ray,500 UNITS - SLIPCOVER,2026-06-01,LE available,441167,tt1629337,Q48751281,maniquerville
+SF-007,"Beautiful Summer, A",,2019,Erotic Nature: The Films of Pierre Creton,Blu ray,500 UNITS - SLIPCOVER,2026-06-01,LE available,,,,
+SF-008,"Razor's Edge, The",,1985,,Blu ray,500 UNITS - SLIPCOVER,2026-07-01,LE available,330377,tt0088673,Q3549854,a-suspended-life
+SF-009,Aloïse,,1975,,Blu ray,500 UNITS - SLIPCOVER,2026-08-01,LE available,64096,tt0071125,Q659442,aloise
+SF-010,Ombres de soie,,,,Blu ray,500 UNITS - SLIPCOVER,2026-09-01,Standard only,,,,
+SF-011,All the Long Nights,,2024,,Blu ray,500 UNITS - SLIPCOVER,2026-10-01,Standard only,1086011,tt26731970,Q124577250,all-the-long-nights
+SF-012,"Two Seasons, Two Strangers",,2025,,Blu ray,500 UNITS - SLIPCOVER,2026-11-01,Standard only,1462735,tt37538491,Q135266274,two-seasons-two-strangers
