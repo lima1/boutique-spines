@@ -18,8 +18,8 @@ Columns (not every label has all of them):
   - UK.Status, US.Status: availability, e.g. "LE available", "Standard only",
     "Pre-order", "OOP"
   - UK.Barcodes, US.Barcodes: barcodes of all editions, separated by "; "
-  - UK.Catalog, US.Catalog (Arrow): catalogue numbers of all editions (Arrow numbers
-    each edition, so Spine is empty)
+  - UK.Catalog, US.Catalog (Arrow, Severin): catalogue numbers of all editions (these
+    labels number each edition, so Spine is empty)
   - TMDB.ID, IMDb.ID, Wikidata.ID, Letterboxd.slug
 
 
