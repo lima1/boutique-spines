@@ -1,12 +1,14 @@
-Spine,Title,Alternative,Year,Format,Limited,US.Release,US.Status,TMDB.ID,IMDb.ID,Wikidata.ID,Letterboxd.slug
-KIM-001,Ma Mère,,2004,Blu ray,"1,000 UNITS - SLIPCOVER",2025-06-01,LE available,48266,tt0381392,Q1918038,ma-mere
-KIM-002,Only the River Flows,,2023,Blu ray,"1,000 UNITS - SLIPCOVER",2025-07-01,LE available,1115379,tt27590147,Q118520286,only-the-river-flows
-KIM-003,Fire Will Come,,2019,Blu ray,500 UNITS - SLIPCOVER,2025-09-01,LE available,575561,tt8212958,Q63254980,fire-will-come
-KIM-004,Creepy,,2016,Blu ray,"2,000 UNITS - SLIPCOVER",2025-10-01,Standard only,380620,tt4900708,Q23013573,creepy
-KIM-005,"Left Behind Daughters Trilogy: The Films of Huang Ji and Ryuji Otsuka, The",,,Blu ray,500 UNITS - SLIPCOVER,2025-12-01,Standard only,,,,
-KIM-006,Plan 75,,2022,Blu ray,500 UNITS - SLIPCOVER,2026-03-01,LE available,958487,tt19719904,Q112971431,plan-75-2022
-KIM-007,Faust,,1994,Blu ray,"1,000 UNITS - SLIPCOVER",2026-04-01,Standard only,18919,tt0109781,Q2593047,faust
-KIM-008,Crimson Gold,,2003,Blu ray,"2,000 UNITS - SLIPCOVER",2026-06-01,LE available,40427,tt0371280,Q2714583,crimson-gold
-KIM-009,Who By Fire,,2024,Blu ray,500 UNITS - SLIPCOVER,2026-07-01,LE available,1001432,tt30521164,Q124005835,who-by-fire
-KIM-010,Joan of Arc,,2019,Blu ray,500 UNITS - SLIPCOVER,2026-08-01,LE available,540111,tt8669356,Q63821555,joan-of-arc-2019
-KIM-011,Manas,,2024,Blu ray,500 UNITS - SLIPCOVER,2026-11-01,LE available,1256408,tt27911420,Q130269583,manas
+Spine,Title,Alternative,Year,Boxset,Format,Limited,US.Release,US.Status,TMDB.ID,IMDb.ID,Wikidata.ID,Letterboxd.slug
+KIM-001,Ma Mère,,2004,,Blu ray,"1,000 UNITS - SLIPCOVER",2025-06-01,LE available,48266,tt0381392,Q1918038,ma-mere
+KIM-002,Only the River Flows,,2023,,Blu ray,"1,000 UNITS - SLIPCOVER",2025-07-01,LE available,1115379,tt27590147,Q118520286,only-the-river-flows
+KIM-003,Fire Will Come,,2019,,Blu ray,500 UNITS - SLIPCOVER,2025-09-01,LE available,575561,tt8212958,Q63254980,fire-will-come
+KIM-004,Creepy,,2016,,Blu ray,"2,000 UNITS - SLIPCOVER",2025-10-01,Standard only,380620,tt4900708,Q23013573,creepy
+KIM-005,Egg and Stone,,2012,The Left Behind Daughters Trilogy: The Films of Huang Ji and Ryuji Otsuka,Blu ray,500 UNITS - SLIPCOVER,2025-12-01,Standard only,150759,tt2167781,Q140819063,
+KIM-005,"Foolish Bird, The",,2017,The Left Behind Daughters Trilogy: The Films of Huang Ji and Ryuji Otsuka,Blu ray,500 UNITS - SLIPCOVER,2025-12-01,Standard only,438030,tt6533000,Q130437706,the-foolish-bird
+KIM-005,Stonewalling,,2022,The Left Behind Daughters Trilogy: The Films of Huang Ji and Ryuji Otsuka,Blu ray,500 UNITS - SLIPCOVER,2025-12-01,Standard only,957996,tt14071684,Q123553658,stonewalling
+KIM-006,Plan 75,,2022,,Blu ray,500 UNITS - SLIPCOVER,2026-03-01,LE available,958487,tt19719904,Q112971431,plan-75-2022
+KIM-007,Faust,,1994,,Blu ray,"1,000 UNITS - SLIPCOVER",2026-04-01,Standard only,18919,tt0109781,Q2593047,faust
+KIM-008,Crimson Gold,,2003,,Blu ray,"2,000 UNITS - SLIPCOVER",2026-06-01,LE available,40427,tt0371280,Q2714583,crimson-gold
+KIM-009,Who By Fire,,2024,,Blu ray,500 UNITS - SLIPCOVER,2026-07-01,LE available,1001432,tt30521164,Q124005835,who-by-fire
+KIM-010,Joan of Arc,,2019,,Blu ray,500 UNITS - SLIPCOVER,2026-08-01,LE available,540111,tt8669356,Q63821555,joan-of-arc-2019
+KIM-011,Manas,,2024,,Blu ray,500 UNITS - SLIPCOVER,2026-11-01,LE available,1256408,tt27911420,Q130269583,manas

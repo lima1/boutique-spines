@@ -1,8 +1,8 @@
-Spine,Title,Alternative,Year,Format,Limited,US.Release,US.Status,TMDB.ID,IMDb.ID,Wikidata.ID,Letterboxd.slug
-MEM-001,Carpet Cowboys,,,Blu ray,"1,000 UNITS - SLIPCOVER",2024-02-01,LE available,,,,
-MEM-002,Rat Film,,2016,Blu ray,"1,000 UNITS - SLIPCOVER",2024-06-01,LE available,409109,tt5840448,Q26832629,rat-film
-MEM-003,Dogleg,,,Blu ray,"1,000 UNITS - SLIPCOVER",2024-09-01,LE available,,,,
-MEM-004,Hippo,,,Blu ray,"1,000 UNITS - SLIPCOVER",2024-12-03,LE available,1081124,tt15468190,Q131100532,hippo
-MEM-005,"Physician, Heal Thyself",,,Blu ray,500 UNITS - SLIPCOVER,2025-04-01,LE available,,,,
-MEM-006,Fraud,,2016,Blu ray,500 UNITS - SLIPCOVER,2025-09-01,Standard only,395649,tt5721714,Q24704339,fraud
-MEM-007,Serious People,,,Blu ray,500 UNITS - SLIPCOVER,2026-04-01,LE available,1391772,tt33430448,Q131978339,serious-people
+Spine,Title,Alternative,Year,Boxset,Format,Limited,US.Release,US.Status,TMDB.ID,IMDb.ID,Wikidata.ID,Letterboxd.slug
+MEM-001,Carpet Cowboys,,,,Blu ray,"1,000 UNITS - SLIPCOVER",2024-02-01,LE available,,,,
+MEM-002,Rat Film,,2016,,Blu ray,"1,000 UNITS - SLIPCOVER",2024-06-01,LE available,409109,tt5840448,Q26832629,rat-film
+MEM-003,Dogleg,,,,Blu ray,"1,000 UNITS - SLIPCOVER",2024-09-01,LE available,,,,
+MEM-004,Hippo,,,,Blu ray,"1,000 UNITS - SLIPCOVER",2024-12-03,LE available,1081124,tt15468190,Q131100532,hippo
+MEM-005,"Physician, Heal Thyself",,,,Blu ray,500 UNITS - SLIPCOVER,2025-04-01,LE available,,,,
+MEM-006,Fraud,,2016,,Blu ray,500 UNITS - SLIPCOVER,2025-09-01,Standard only,395649,tt5721714,Q24704339,fraud
+MEM-007,Serious People,,,,Blu ray,500 UNITS - SLIPCOVER,2026-04-01,LE available,1391772,tt33430448,Q131978339,serious-people

@@ -1,12 +1,12 @@
-Spine,Title,Alternative,Year,Format,Limited,US.Release,US.Status,TMDB.ID,IMDb.ID,Wikidata.ID,Letterboxd.slug
-DSKY-001,"Desert, A",,2024,Blu ray,"1,000 UNITS - SLIPCOVER",2026-01-01,LE available,1276038,tt32139458,Q126416884,a-desert
-DSKY-002,"G, The",,2023,Blu ray,500 UNITS - SLIPCOVER,2026-03-01,LE available,1190836,tt29486765,Q123488697,the-g
-DSKY-003,Lilly Lives Alone,,,Blu ray,500 UNITS - SLIPCOVER,2026-03-01,LE available,,,,
-DSKY-004,She Loved Blossoms More,,2024,Blu ray,"1,000 UNITS - SLIPCOVER",2026-04-01,LE available,1119093,tt26932649,Q138947323,she-loved-blossoms-more
-DSKY-005,Birdeater,,2023,Blu ray,500 UNITS - SLIPCOVER,2026-05-01,Standard only,1114137,tt20674132,Q118274978,birdeater
-DSKY-006,Drive Back,,2024,Blu ray,500 UNITS - SLIPCOVER,2026-06-01,Standard only,1022892,tt23639696,Q136996619,drive-back
-DSKY-007,Citizen Sleuth,,,Blu ray,500 UNITS - SLIPCOVER,2026-07-01,LE available,,,,
-DSKY-008,Tenement,,2024,Blu ray,500 UNITS - SLIPCOVER,2026-08-01,Standard only,1219522,tt11952626,Q131358516,tenement-2024
-DSKY-009,Mārama,,2025,Blu ray,"1,000 UNITS - SLIPCOVER",2026-09-01,LE available,1364953,tt15284556,Q131613343,marama
-DSKY-010,I Will Never Leave You Alone,,,Blu ray,500 UNITS - SLIPCOVER,2026-09-01,LE available,,,,
-DSKY-011,Blackout,,2023,Blu ray,"1,500 UNITS - SLIPCOVER",2026-10-01,LE available,1042623,tt23186596,Q127013159,blackout-2023
+Spine,Title,Alternative,Year,Boxset,Format,Limited,US.Release,US.Status,TMDB.ID,IMDb.ID,Wikidata.ID,Letterboxd.slug
+DSKY-001,"Desert, A",,2024,,Blu ray,"1,000 UNITS - SLIPCOVER",2026-01-01,LE available,1276038,tt32139458,Q126416884,a-desert
+DSKY-002,"G, The",,2023,,Blu ray,500 UNITS - SLIPCOVER,2026-03-01,LE available,1190836,tt29486765,Q123488697,the-g
+DSKY-003,Lilly Lives Alone,,,,Blu ray,500 UNITS - SLIPCOVER,2026-03-01,LE available,,,,
+DSKY-004,She Loved Blossoms More,,2024,,Blu ray,"1,000 UNITS - SLIPCOVER",2026-04-01,LE available,1119093,tt26932649,Q138947323,she-loved-blossoms-more
+DSKY-005,Birdeater,,2023,,Blu ray,500 UNITS - SLIPCOVER,2026-05-01,Standard only,1114137,tt20674132,Q118274978,birdeater
+DSKY-006,Drive Back,,2024,,Blu ray,500 UNITS - SLIPCOVER,2026-06-01,Standard only,1022892,tt23639696,Q136996619,drive-back
+DSKY-007,Citizen Sleuth,,,,Blu ray,500 UNITS - SLIPCOVER,2026-07-01,LE available,,,,
+DSKY-008,Tenement,,2024,,Blu ray,500 UNITS - SLIPCOVER,2026-08-01,Standard only,1219522,tt11952626,Q131358516,tenement-2024
+DSKY-009,Mārama,,2025,,Blu ray,"1,000 UNITS - SLIPCOVER",2026-09-01,LE available,1364953,tt15284556,Q131613343,marama
+DSKY-010,I Will Never Leave You Alone,,,,Blu ray,500 UNITS - SLIPCOVER,2026-09-01,LE available,,,,
+DSKY-011,Blackout,,2023,,Blu ray,"1,500 UNITS - SLIPCOVER",2026-10-01,LE available,1042623,tt23186596,Q127013159,blackout-2023

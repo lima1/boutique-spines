@@ -1,5 +1,5 @@
-Spine,Title,Alternative,Year,Format,Limited,US.Release,US.Status,TMDB.ID,IMDb.ID,Wikidata.ID,Letterboxd.slug
-SKUSA-001,Deadlock,,1970,Blu ray/4K,"2,000 UNITS - SLIPCOVER",2021-07-01,OOP,79830,tt0065620,Q325574,deadlock
-SKUSA-002,Out of Order,Abwärts,1984,Blu ray/4K,"3,000 UNITS - SLIPCOVER",2022-06-01,OOP,10672,tt0086846,Q336364,out-of-order-1984
-SKUSA-003,Supermarkt,,1974,Blu ray/4K,"2,000 UNITS - SLIPCOVER",2024-06-01,OOP,218257,tt0070755,Q15849655,supermarket-1974
-SKUSA-004,White Star,,1983,Blu ray/4K,"1,500 UNITS - SLIPCOVER",2026-10-01,LE available,194160,tt0086578,Q1587378,white-star
+Spine,Title,Alternative,Year,Boxset,Format,Limited,US.Release,US.Status,TMDB.ID,IMDb.ID,Wikidata.ID,Letterboxd.slug
+SKUSA-001,Deadlock,,1970,,Blu ray/4K,"2,000 UNITS - SLIPCOVER",2021-07-01,OOP,79830,tt0065620,Q325574,deadlock
+SKUSA-002,Out of Order,Abwärts,1984,,Blu ray/4K,"3,000 UNITS - SLIPCOVER",2022-06-01,OOP,10672,tt0086846,Q336364,out-of-order-1984
+SKUSA-003,Supermarkt,,1974,,Blu ray/4K,"2,000 UNITS - SLIPCOVER",2024-06-01,OOP,218257,tt0070755,Q15849655,supermarket-1974
+SKUSA-004,White Star,,1983,,Blu ray/4K,"1,500 UNITS - SLIPCOVER",2026-10-01,LE available,194160,tt0086578,Q1587378,white-star

@@ -1,8 +1,8 @@
-Spine,Title,Alternative,Year,Format,Limited,US.Release,US.Status,TMDB.ID,IMDb.ID,Wikidata.ID,Letterboxd.slug
-MAG-001,Murder Party,,2007,Blu ray,"2,000 UNITS - SLIPCOVER",2024-10-01,Standard only,13561,tt0878695,Q6937678,murder-party
-MAG-002,"Last Circus, The",,2010,Blu ray,"2,000 UNITS - SLIPCOVER",2025-01-01,LE available,56812,tt1572491,Q1198387,the-last-circus
-MAG-003,Severance,,2006,Blu ray,"2,000 UNITS - SLIPCOVER",2025-04-01,LE available,5072,tt0464196,Q870666,severance
-MAG-004,Bad Luck Banging or Loony Porn,,2021,Blu ray,"1,000 UNITS - SLIPCOVER",2026-02-01,Standard only,790496,tt14033502,Q105441000,bad-luck-banging-or-loony-porn
-MAG-005,Boarding Gate,,2007,Blu ray,"1,000 UNITS - SLIPCOVER",2026-04-01,Standard only,14735,tt0493402,Q2907529,boarding-gate
-MAG-006,Redacted,,2007,Blu ray,"1,000 UNITS - SLIPCOVER",2026-06-01,LE available,11600,tt0937237,Q1753795,redacted
-MAG-007,Not Quite Hollywood,,2008,Blu ray,"1,000 UNITS - SLIPCOVER",2026-08-01,Standard only,16194,tt0996966,Q7062172,not-quite-hollywood
+Spine,Title,Alternative,Year,Boxset,Format,Limited,US.Release,US.Status,TMDB.ID,IMDb.ID,Wikidata.ID,Letterboxd.slug
+MAG-001,Murder Party,,2007,,Blu ray,"2,000 UNITS - SLIPCOVER",2024-10-01,Standard only,13561,tt0878695,Q6937678,murder-party
+MAG-002,"Last Circus, The",,2010,,Blu ray,"2,000 UNITS - SLIPCOVER",2025-01-01,LE available,56812,tt1572491,Q1198387,the-last-circus
+MAG-003,Severance,,2006,,Blu ray,"2,000 UNITS - SLIPCOVER",2025-04-01,LE available,5072,tt0464196,Q870666,severance
+MAG-004,Bad Luck Banging or Loony Porn,,2021,,Blu ray,"1,000 UNITS - SLIPCOVER",2026-02-01,Standard only,790496,tt14033502,Q105441000,bad-luck-banging-or-loony-porn
+MAG-005,Boarding Gate,,2007,,Blu ray,"1,000 UNITS - SLIPCOVER",2026-04-01,Standard only,14735,tt0493402,Q2907529,boarding-gate
+MAG-006,Redacted,,2007,,Blu ray,"1,000 UNITS - SLIPCOVER",2026-06-01,LE available,11600,tt0937237,Q1753795,redacted
+MAG-007,Not Quite Hollywood,,2008,,Blu ray,"1,000 UNITS - SLIPCOVER",2026-08-01,Standard only,16194,tt0996966,Q7062172,not-quite-hollywood
